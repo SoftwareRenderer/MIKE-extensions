@@ -171,16 +171,6 @@
       "language": "go",
       "initParamsOverride": {
         "initializationOptions": {
-          "hover": {
-            "actions": {
-              "enabled": true
-            }
-          },
-          "codeLens": {
-            "disable": [
-              "generated_test"
-            ]
-          },
           "hints": {
             "assignVariableType": true,
             "compositeLiteralFields": true,
